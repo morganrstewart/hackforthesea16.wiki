@@ -15,10 +15,11 @@ In a hackathon weekend, we weren’t going to get new injection molded waterproo
 - Peanut butter jar
 
 ![pouch](https://goo.gl/photos/xgVRuNdNV3QZN2zM6)
-![plastic jar](https://goo.gl/photos/kj1QBAq6vHswWstB9)``
+![plastic jar](https://goo.gl/photos/kj1QBAq6vHswWstB9)
  
 ## Things that showed promise:
 - Mason jars
+
 ![mason jar](https://goo.gl/photos/skrohnBZsMPqLaJr6)
  
 ## Lessons Learned:
