@@ -5,6 +5,8 @@ This probably wouldn’t work from sinker to float, see here: https://www.thethi
 But it could be a good communication strategy from float back to home or data collection station
  
 ### Adafruit Bluefruit Feather
+Adafruit Tutorial for setup here: https://learn.adafruit.com/adafruit-feather-32u4-bluefruit-le/overview
+
 This was wicked easy to get set up and communicating with my phone
 Has accelerometer
 If you were doing a floating sensor within bluetooth range of your phone, this could be a good option
